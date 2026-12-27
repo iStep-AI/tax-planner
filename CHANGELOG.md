@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.2 (2026-12-27)
+- Renamed internal variables the Claude directory scanner misread as a credential (`key` → `leverName`, `$()` money helper → `money()`). No change to the math.
+
 ## 0.1.1 (2026-12-27)
 - Plugin moved to `plugins/istep-tax-planner/` and renamed `istep-tax-planner` for the Claude plugin directory. Install with `/plugin install istep-tax-planner@istep-tax`.
 - Skill settings (frontmatter) rewritten as plain quoted lines.

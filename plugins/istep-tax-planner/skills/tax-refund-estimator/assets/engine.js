@@ -305,10 +305,10 @@
   }
 
   // Extra lever amount needed to drop one federal bracket (binary search), or null.
-  function dropPoint(data, year, levers, key, maxExtra) {
+  function dropPoint(data, year, levers, leverName, maxExtra) {
     const r0 = compute(data, year, levers);
     if (r0.bracket.i === 0) return null;
-    const at = (x) => compute(data, year, Object.assign({}, levers, { [key]: n(levers[key]) + x }));
+    const at = (x) => compute(data, year, Object.assign({}, levers, { [leverName]: n(levers[leverName]) + x }));
     if (at(maxExtra).bracket.i >= r0.bracket.i) return null;
     let lo = 0, hi = maxExtra;
     while (hi - lo > 1) { const m = Math.floor((lo + hi) / 2); if (at(m).bracket.i < r0.bracket.i) hi = m; else lo = m; }

@@ -1,7 +1,7 @@
 {
   "name": "istep-tax-planner",
   "displayName": "iStep Tax Planner",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Turn last year's tax return into an interactive 2026 refund estimator: sliders for 401(k), HSA, IRA, business spending, Roth conversion, investments, charity and pay, plus what it takes to drop a tax bracket. Checks itself against last year's return first. Free, by iStep.",
   "author": {
     "name": "iStep",
