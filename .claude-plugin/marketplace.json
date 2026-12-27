@@ -1,0 +1,8 @@
+{
+  "name": "istep-tax",
+  "description": "iStep Tax Planner: see your tax refund before you file, and play with the levers that change it.",
+  "owner": { "name": "iStep", "url": "https://istep.dev" },
+  "plugins": [
+    { "name": "tax-planner", "source": "./", "description": "Turn last year's tax return into an interactive 2026 refund estimator with levers you can play with." }
+  ]
+}
