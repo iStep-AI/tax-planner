@@ -1,6 +1,6 @@
 // Engine tests: synthetic households worked by hand from the IRS 2025/2026 tables (Rev. Proc. 2024-40 / 2025-32).
 // Run: node tests/engine.test.js
-const E = require('../skills/tax-refund-estimator/assets/engine.js');
+const E = require('../plugins/istep-tax-planner/skills/tax-refund-estimator/assets/engine.js');
 let fail = 0, pass = 0;
 const eq = (name, got, want, tol = 1) => {
   if (Math.abs(got - want) <= tol) { pass++; } else { fail++; console.log('FAIL', name, 'got', got, 'want', want); }

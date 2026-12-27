@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Sample household must reconcile and build into one self-contained page.
 set -euo pipefail
-cd "$(dirname "$0")/../skills/tax-refund-estimator"
+cd "$(dirname "$0")/../plugins/istep-tax-planner/skills/tax-refund-estimator"
 out="$(mktemp -d)/sample.html"
 node scripts/check.js examples/sample-household.json >/dev/null
 python3 scripts/build.py examples/sample-household.json "$out" >/dev/null

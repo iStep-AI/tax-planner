@@ -63,7 +63,7 @@ Plus a **bracket ladder** that shows where you sit, a **"Show me that"** button 
 **Claude Code**
 ```
 /plugin marketplace add iStep-AI/tax-planner
-/plugin install tax-planner@istep-tax
+/plugin install istep-tax-planner@istep-tax
 ```
 
 **OpenClaw** (from [ClawHub](https://clawhub.ai))
@@ -107,14 +107,16 @@ Everything runs in your own Claude or OpenClaw session. The calculator is a sing
 ## What's in the repo
 
 ```
-skills/tax-refund-estimator/
-  SKILL.md                 how Claude runs it, step by step
-  assets/engine.js         the tax math (federal 2025/2026 + generic state)
-  assets/template.html     the calculator page (iStep look)
-  scripts/check.js         re-creates last year and prints the forecast
-  scripts/build.py         builds the one-file page
-  references/              data schema, form-by-form extraction guide, state guide
-  examples/                a made-up household
+plugins/istep-tax-planner/   the plugin (this folder is what Claude installs)
+  .claude-plugin/plugin.json
+  skills/tax-refund-estimator/
+    SKILL.md                 how Claude runs it, step by step
+    assets/engine.js         the tax math (federal 2025/2026 + generic state)
+    assets/template.html     the calculator page (iStep look)
+    scripts/check.js         re-creates last year and prints the forecast
+    scripts/build.py         builds the one-file page
+    references/              data schema, form-by-form extraction guide, state guide
+    examples/                a made-up household
 tests/                     engine checks + build test
 evals/                     Claude skill evals
 docs/                      the live demo (GitHub Pages)

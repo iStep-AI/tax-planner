@@ -11,4 +11,4 @@ labels: bug
 
 **Filing status, year, and which lever or line looks wrong:**
 
-Don't share a real return, Social Security numbers or account numbers. If you can, reproduce it with made-up numbers in `skills/tax-refund-estimator/examples/sample-household.json`.
+Don't share a real return, Social Security numbers or account numbers. If you can, reproduce it with made-up numbers in `plugins/istep-tax-planner/skills/tax-refund-estimator/examples/sample-household.json`.

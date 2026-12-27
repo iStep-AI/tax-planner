@@ -1,8 +1,8 @@
 ---
 name: tax-refund-estimator
-description: Build an interactive US tax refund estimator from the user's last tax return. The user uploads last year's return (Form 1040 PDF or photos), answers a few questions about this year, and gets a one-page slider calculator showing their federal + state refund, their tax bracket, and what levers (401(k), HSA, IRA, business spending, Roth conversion, selling investments, charity, pay changes) would change it, including how much it takes to drop a bracket. Use when someone asks "how much will I get back", "what will I owe", wants to plan taxes for 2026, compare tax moves, see how a deduction changes their refund, or shares a tax return and asks what to do with it.
+description: "Build an interactive US tax refund estimator from the user's last tax return. The user uploads last year's return (Form 1040 PDF or photos), answers a few questions about this year, and gets a one-page slider calculator showing their federal + state refund, their tax bracket, and what levers (401(k), HSA, IRA, business spending, Roth conversion, selling investments, charity, pay changes) would change it, including how much it takes to drop a bracket. Use when someone asks \"how much will I get back\", \"what will I owe\", wants to plan taxes for 2026, compare tax moves, see how a deduction changes their refund, or shares a tax return and asks what to do with it."
 license: MIT
-metadata: {"author": "iStep (istep.dev)", "version": "0.1.0", "openclaw": {"requires": {"bins": ["node", "python3"]}}}
+compatibility: "Needs node and python3 to build the page."
 ---
 
 # Tax refund estimator

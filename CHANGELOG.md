@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-12-27)
+- Plugin moved to `plugins/istep-tax-planner/` and renamed `istep-tax-planner` for the Claude plugin directory. Install with `/plugin install istep-tax-planner@istep-tax`.
+- Skill settings (frontmatter) rewritten as plain quoted lines.
+
 ## 0.1.0 (2026-12-27)
 - First release: the `tax-refund-estimator` skill.
 - Federal engine for tax years 2025 and 2026 (IRS Rev. Proc. 2024-40 and 2025-32), all filing statuses, including the 2025 tax law changes: tips, overtime, senior and car-loan deductions, the $40,000 SALT cap, the 2026 charity rules.
