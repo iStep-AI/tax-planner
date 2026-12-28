@@ -9,5 +9,6 @@ Made by iStep (https://istep.dev). Free, MIT. Full docs, live demo and tests: ht
 ## Install in Claude Code
 
 ```
-/plugin install istep-tax-planner --marketplace iStep-AI/tax-planner
+/plugin marketplace add iStep-AI/tax-planner
+/plugin install istep-tax-planner@istep-tax
 ```
