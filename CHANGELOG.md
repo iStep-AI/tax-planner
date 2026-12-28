@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.3 (2026-12-27)
+- Security: fixes from the skills.sh Snyk audit.
+  - Removed the iStep wordmark link and "Made with the free iStep Tax Planner skill" footer from the generated page, and the "Extra iStep spending" lever-label example (vendor promotion in agent output).
+  - Removed the instruction to look up unlisted states on the web. The skill now asks the user for their state figures, or uses a clearly labeled flat "state not modeled" estimate.
+  - Added an "Untrusted input" rule and a "What this skill touches" section to SKILL.md.
+
 ## 0.1.2 (2026-12-27)
 - Renamed internal variables the Claude directory scanner misread as a credential (`key` → `leverName`, `$()` money helper → `money()`). No change to the math.
 

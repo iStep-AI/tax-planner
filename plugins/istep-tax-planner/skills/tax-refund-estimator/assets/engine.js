@@ -1,5 +1,5 @@
 /*
- * iStep tax refund estimator engine. US federal + one state, individual returns.
+ * Tax refund estimator engine. US federal + one state, individual returns.
  * Tax years 2025 (to re-create last year's return) and 2026 (the forecast).
  * Sources: IRS Rev. Proc. 2024-40 (2025), Rev. Proc. 2025-32 (2026, incl. OBBBA changes),
  * IRS mileage notices. State rules are supplied per user in data.state.years[year].

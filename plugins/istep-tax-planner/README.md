@@ -4,7 +4,7 @@ Turn last year's tax return into an interactive 2026 refund estimator. Sliders f
 
 The page it builds runs in your browser and makes no network calls. It gives an estimate, not tax advice.
 
-Free, by [iStep](https://istep.dev). Full docs, live demo and tests: https://github.com/iStep-AI/tax-planner
+Made by iStep (https://istep.dev). Free, MIT. Full docs, live demo and tests: https://github.com/iStep-AI/tax-planner
 
 ## Install in Claude Code
 

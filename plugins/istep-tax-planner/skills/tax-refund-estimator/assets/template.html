@@ -8,7 +8,6 @@
 *{box-sizing:border-box}html,body{margin:0;background:var(--night);color:var(--ink);font:16px/1.6 var(--sans);-webkit-text-size-adjust:100%}
 .wrap{max-width:1100px;margin:0 auto;padding:0 max(14px,env(safe-area-inset-left)) 60px}
 .band{display:flex;justify-content:space-between;align-items:center;padding:18px 0 0}
-.band svg{height:30px;width:auto;display:block}
 .eyebrow,.lab,.mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.16em;font-size:11px;color:var(--mut)}
 h1{font-size:clamp(30px,5.2vw,46px);font-weight:800;letter-spacing:-.025em;line-height:1.08;margin:26px 0 6px}
 .rule{width:56px;height:3px;background:var(--green);border-radius:2px;margin:14px 0 10px}
@@ -52,14 +51,11 @@ details{margin-top:2px;border-bottom:1px solid var(--line)}summary{cursor:pointe
 .toggle input{width:44px;height:44px;flex:0 0 44px;margin:0;accent-color:var(--green)}
 a{color:var(--green)}
 .foot{text-align:center;margin-top:34px;padding-top:18px;border-top:1px solid var(--line)}
-.foot .tag{font-family:var(--sans);text-transform:none;letter-spacing:0;font-size:14px;color:var(--ink);margin:8px 0 4px}
-.foot a{display:inline-block;padding:12px 6px;min-height:44px;min-width:56px;color:var(--green);text-decoration:none}
-.foot svg{height:22px;width:auto}
 @media (prefers-reduced-motion:no-preference){.rise{opacity:0;transform:translateY(10px);animation:rise .5s cubic-bezier(.2,.8,.2,1) forwards}
 .d1{animation-delay:.05s}.d2{animation-delay:.12s}.d3{animation-delay:.19s}.d4{animation-delay:.26s}.d5{animation-delay:.33s}
 @keyframes rise{to{opacity:1;transform:none}}}
 </style></head><body><div class="wrap">
-<div class="band"><a href="https://istep.dev" target="_blank" rel="noopener" aria-label="iStep" style="min-height:44px;display:flex;align-items:center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 40" role="img" aria-label="iStep"><g fill="#C6FF3D"><rect x="2" y="27" width="6" height="9" rx="1" opacity=".4"/><rect x="10" y="21" width="6" height="15" rx="1" opacity=".6"/><rect x="18" y="15" width="6" height="21" rx="1" opacity=".8"/><rect x="26" y="9" width="6" height="27" rx="1"/></g><text x="40" y="35" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="800" font-size="31" letter-spacing="-1.2" fill="#F2F4F8">iStep</text></svg></a><span class="eyebrow">Tax Planner</span></div>
+<div class="band"><span class="eyebrow">Tax Planner</span></div>
 <h1 id="title" class="rise">Tax Refund Estimator</h1><div class="rule"></div>
 <div class="sub rise d1" id="subtitle"></div>
 <div class="card rise d2"><div class="hero">
@@ -82,7 +78,7 @@ a{color:var(--green)}
   <button class="btn alt" id="reset">Reset everything</button></div>
 <div class="card" style="margin-top:14px"><h2 id="reconTitle">Checked against last year's return</h2><div id="recon" class="note"></div></div>
 <div class="card" style="margin-top:14px"><h2>Read this before acting</h2><ul class="note" id="notes"></ul></div>
-<div class="foot mono"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 40" role="img" style="height:22px" aria-label="iStep"><g fill="#C6FF3D"><rect x="2" y="27" width="6" height="9" rx="1" opacity=".4"/><rect x="10" y="21" width="6" height="15" rx="1" opacity=".6"/><rect x="18" y="15" width="6" height="21" rx="1" opacity=".8"/><rect x="26" y="9" width="6" height="27" rx="1"/></g><text x="40" y="35" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="800" font-size="31" letter-spacing="-1.2" fill="#F2F4F8">iStep</text></svg><div class="tag">Innovative solutions to everyday problems.</div>An estimate to plan with, not tax advice · Your numbers never leave this page<br>Made with the free iStep Tax Planner skill for Claude · <a href="https://istep.dev" target="_blank" rel="noopener">istep.dev</a> · <span id="stamp"></span></div>
+<div class="foot mono">An estimate to plan with, not tax advice · Your numbers never leave this page<br><span id="stamp"></span></div>
 </div>
 <script>/*__ENGINE__*/</script>
 <script>window.TAX_DATA = /*__DATA__*/;</script>
